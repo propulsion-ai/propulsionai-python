@@ -216,8 +216,6 @@ class PropulsionAI(SyncAPIClient):
 
 
 class AsyncPropulsionAI(AsyncAPIClient):
-    models: resources.AsyncModelsResource
-    datasets: resources.AsyncDatasetsResource
     with_raw_response: AsyncPropulsionAIWithRawResponse
     with_streaming_response: AsyncPropulsionAIWithStreamedResponse
 
